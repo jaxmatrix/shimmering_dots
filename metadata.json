@@ -1,0 +1,5 @@
+{
+  "name": "Flickering Dot Grid",
+  "description": "A React application featuring an interactive 3D dot grid background using shaders. Dots flicker and elevate based on mouse proximity.",
+  "requestFramePermissions": []
+}
